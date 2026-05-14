@@ -1,0 +1,4 @@
+Hand_sign/
+__pycache__/
+*.pyc
+*.pkl
